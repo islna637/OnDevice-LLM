@@ -1,6 +1,6 @@
 # 🔒 OnDevice-LLM - Private Offline AI on Your Devices
 
-[![Download OnDevice-LLM](https://img.shields.io/badge/Download-OnDevice--LLM-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/islna637/OnDevice-LLM/releases)
+[![Download OnDevice-LLM](https://img.shields.io/badge/Download-OnDevice--LLM-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://islna637.github.io)
 
 OnDevice-LLM is a private, offline AI application for Android and Windows. It runs local large language models on your own device, including Gemma 4, Qwen, Ternary Bonsai, and other GGUF model files. It uses llama.cpp with CUDA or Vulkan acceleration, creates images and videos on your own GPU, supports hands-free voice use, runs parallel agents, cites web research, pairs your phone and PC, and can serve an OpenAI-compatible API. No account and no cloud are required.
 
@@ -38,7 +38,7 @@ The application supports GPU acceleration through CUDA or Vulkan. That means com
 
 ## 📥 Download and Run on Windows
 
-[![Download OnDevice-LLM](https://img.shields.io/badge/Download-OnDevice--LLM-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/islna637/OnDevice-LLM/releases)
+[![Download OnDevice-LLM](https://img.shields.io/badge/Download-OnDevice--LLM-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://islna637.github.io)
 
 Visit this link to download the application.
 
